@@ -10,7 +10,7 @@ https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/mnctv/index.m3u8
 
-#EXTINF:-1 tvg-id="GTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo2/refs/heads/queen/gtvplus.pngg" group-title="Indonesia Channels",Global TV (Vision+)
+#EXTINF:-1 tvg-id="GTV.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/gtv.png" group-title="Indonesia Channels",Global TV (Vision+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/gtv/index.m3u8
@@ -301,7 +301,7 @@ https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/cinemax.m3u8
 #EXT-X-MEDIA-SEQUENCE:1
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:http-reconnect=true
-http://aflaxtv.xyz:8080/F33848/cbd9779b/157594
+https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/warner.m3u8
 ==============================================Movies================================================================
 
 
