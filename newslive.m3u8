@@ -228,6 +228,26 @@ https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 #EXTINF:-1 tvg-id="DMTVMalang.id@SD" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/saliratv.png" group-title="BERITA_Channels",SALIRA TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++=
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png",AGS BIOSKOP ASIA
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnlamYgyGcbZQOH8hOqlgE-0
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png",AGS BIOSKOP INDONESIA
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjT7Pleimq6kGu5u8wk5fKY
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png",AGS BIOSKOP ADVENTURE
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnoAJsa-p_DbXtk1QFyEm5Sw
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png",AGS BIOSKOP ACTIONS
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnrGwgMAONzS0eHXry7a8Hdk
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png",",AGS BIOSKOP PREMIERE
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnm5ohnnORw-N1qSHTa6RYZ0
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png",",AGS BIOSKOP ANIMATION
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnln9WV9nZwdgRzA_d6wvmJ0
+
+
+===========================================================================================================
 #EXTINF:-1 group-title="starla_music" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo2/refs/heads/queen/starla.png",STARA TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
 #EXTVLCOPT:network-caching=12000
