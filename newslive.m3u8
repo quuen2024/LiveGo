@@ -51,7 +51,9 @@
   </script>
 </body>
 </html>
-
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=5000000
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/rcti.png" group-title="Indonesia Channels",RCTI 
 #EXTVLCOPT:http-user-agent=VLC/3.0.18
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
@@ -72,7 +74,6 @@ http://qtv.my.id/vision/index.m3u8?id=3
 #EXTINF:-1 tvg-id="indosiar" group-title="Indonesia Channels" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/indosiar.png", INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8
-https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/indosiar.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/sctv.png" group-title="Indonesia Channels", SCTV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
