@@ -1,3 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Raw Player</title>
+</head>
+<body>
+  <div id="player-wrap">
+    <video id="video-player" controls width="720" playsinline></video>
+    <div id="playlist"></div>
+  </div>
+
+  <script>
+    const RAW_PLAYLIST_URL =
+      "https://raw.githubusercontent.com/<username>/<repo>/<branch>/playlist.json";
+
+    const videoEl = document.getElementById("video-player");
+    const listEl = document.getElementById("playlist");
+
+    async function initPlayer() {
+      try {
+        const res = await fetch(RAW_PLAYLIST_URL, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const items = await res.json(); // Format: [{"title":"...","src":"https://..."}]
+
+        if (!Array.isArray(items) || items.length === 0) return;
+
+        videoEl.src = items[0].src;
+        listEl.innerHTML = items
+          .map(
+            (item, i) =>
+              `<button type="button" data-idx="${i}">${item.title || "Track " + (i + 1)}</button>`
+          )
+          .join("");
+
+        listEl.addEventListener("click", (e) => {
+          const btn = e.target.closest("button[data-idx]");
+          if (!btn) return;
+          const item = items[Number(btn.dataset.idx)];
+          if (!item?.src) return;
+          videoEl.src = item.src;
+          videoEl.play().catch(() => {});
+        });
+      } catch (err) {
+        listEl.textContent = "Gagal memuat daftar putar: " + err.message;
+      }
+    }
+
+    initPlayer();
+  </script>
+</body>
+</html>
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/rcti.png" group-title="Indonesia Channels",RCTI 
 #EXTVLCOPT:http-user-agent=VLC/3.0.18
@@ -19,6 +72,7 @@ http://qtv.my.id/vision/index.m3u8?id=3
 #EXTINF:-1 tvg-id="indosiar" group-title="Indonesia Channels" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/indosiar.png", INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8
+https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/indosiar.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/sctv.png" group-title="Indonesia Channels", SCTV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
