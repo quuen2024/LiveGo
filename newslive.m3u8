@@ -25,7 +25,6 @@ http://qtv.my.id/vision/index.m3u8?id=3
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
-https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/sctv.png" group-title="Indonesia Channels", SCTV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -40,31 +39,12 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9e9aba7068ca4c7f8a73381bef5f8742/in
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_uakgnhip
 
-#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/transtv.png" group-title="Indonesia Channels",TransTV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpACZ3RxgaRQeEEvN5gKpCw
 
 #EXTINF:-1 tvg-name="TRANS 7" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/trans7.png" group-title="Indonesia Channels", TRANS 7
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_a7dno7wk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_a7dno7wk
-
-#EXTINF:-1 group-title="Indonesia Channels" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/trans7.png",Trans 7 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:network-caching=12000
-#EXTVLCOPT:deinterlace=1
-#EXTVLCOPT:deinterlace-mode=linear
-#EXTVLCOPT:avcodec-hw=any
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkVXeCd6S_Wt28LRiOkqhJE
 
 #EXTINF:-1 tvg-id="810.Trans" group-title="Indonesia Channels" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/antv.png",ANTV 
 #EXTVLCOPT:http-referrer=https://www.visionplus.id
@@ -103,7 +83,6 @@ https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/indosianan.m3u
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/02.m3u8
-https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnmlelztcgdwMLEZrcscWsjU
 
 #EXTINF:-1 tvg-id="" group-title="Indonesia Channels" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/daaitv.png", DAAIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
@@ -203,10 +182,7 @@ https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/cnbc.png" group-title="BERITA_Channels", CNBC Indonesia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-url="https://bit.ly/JejeVisionEPG" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/GarudaTv.png" group-title="BERITA_Channels",Garuda TV
-https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
+https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/cnbc.m3u8
 
 #EXTINF:-1 tvg-id="IDXChannel.id@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/IDXChannel.png" group-title="BERITA_Channels",IDX (Vision+)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -229,10 +205,6 @@ http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PadangTV.id@SD" tvg-logo="https://i.imgur.com/EL2BfxY.png" group-title="BERITA_Channels",Padang TV
 http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/Riau_TV.png" group-title="BERITA_Channels", Riau TV
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 
 #EXTINF:-1 group-title="BERITA_Channels" tvg-id="TVRIWorld.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/logo/refs/heads/queen/tvriworld.png",TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
@@ -550,26 +522,56 @@ http://013tv.com:8080/F12744/346751ce/264769
 https://dsgtq5sngxkde.cloudfront.net/zeebioskop/index.m3u8
 --------------------------------------------------------------------------------------------
 #EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP ASIA
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnlamYgyGcbZQOH8hOqlgE-0
 
 #EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP INDONESIA
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnjT7Pleimq6kGu5u8wk5fKY
 
 #EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP ADVENTURE
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnoAJsa-p_DbXtk1QFyEm5Sw
 
 #EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP ACTIONS
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnrGwgMAONzS0eHXry7a8Hdk
 
 #EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP PREMIERE
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnm5ohnnORw-N1qSHTa6RYZ0
 
 #EXTINF:-1 tvg-id="ags.id" tvg-logo="https://raw.githubusercontent.com/quuen2024/life/refs/heads/queen/AGSBioskopIndonesia.png" group-title="AGS_Channels",AGS BIOSKOP ANIMATION
+#EXT-X-VERSION:3
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:1
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnln9WV9nZwdgRzA_d6wvmJ0
 
